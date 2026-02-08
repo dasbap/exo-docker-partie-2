@@ -1,0 +1,8 @@
+node_modules/
+gran-projet.zip
+.env
+.DS_Store
+npm-debug.log
+dist/
+/.vscode/
+db_data/
